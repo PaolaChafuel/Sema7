@@ -1,0 +1,9 @@
+SEMANA 7 - REPORTE DE FACTURA
+1. Iniciar Apache y MySQL en XAMPP.
+2. Node.js compatible con el proyecto original Angular 22: 22.22.3+ (rama 22), 24.15+ (rama 24) o 26+.
+3. Abrir Facturas.sln en Visual Studio 2022 con herramientas JavaScript/TypeScript. En terminal, cd frontend/facturas, npm ci, npm start. Alternativa: Ejecutar.cmd.
+4. Abrir http://localhost:4200/facturas. La API se copia automáticamente a C:/xampp/htdocs/api-facturas. Si XAMPP está en otra carpeta, establecer XAMPP_HTDOCS antes de npm start.
+5. La primera consulta crea factura_sexto y carga la factura de ejemplo 001-001-000000006 ($734.50) si la base no existe. Si ya existe, se conserva y se usa su estructura original; no se insertan datos de prueba. Si desea una base de prueba separada, cambie database en C:/xampp/htdocs/api-facturas/config.php a factura_sexto_demo.
+6. Si root tiene contraseña o MySQL usa otro puerto, editar config.php en la carpeta publicada. Si Apache no usa puerto 80, cambiar target en proxy.conf.json y reiniciar Angular.
+7. Ver factura, Imprimir o Descargar PDF. jsPDF genera el archivo en el navegador desde los datos de la API PHP. No es comprobante tributario autorizado.
+8. Se conservan los módulos Inicio, Clientes y Productos originales; estos últimos eran marcadores sin funcionalidad.
